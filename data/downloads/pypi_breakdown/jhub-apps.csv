@@ -710,3 +710,7 @@ date,dimension,category,count
 2026-11-26,system,null,3
 2026-11-27,python_minor,null,28
 2026-11-27,system,null,28
+2026-11-28,python_minor,3.10,1
+2026-11-28,python_minor,null,2
+2026-11-28,system,Linux,1
+2026-11-28,system,null,2
