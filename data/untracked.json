@@ -10,6 +10,7 @@
   "nebari/mem0-pack-server",
   "nebari/mem0-pack-tools",
   "nebari/openmeter",
-  "nebari/pack-testbed-app"
+  "nebari/pack-testbed-app",
+  "nebari/tapas"
  ]
 }
