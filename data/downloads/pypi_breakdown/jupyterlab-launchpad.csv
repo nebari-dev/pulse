@@ -1223,3 +1223,9 @@ date,dimension,category,count
 2026-12-04,python_minor,null,1
 2026-12-04,system,Linux,16
 2026-12-04,system,null,1
+2026-12-05,python_minor,3.11,4
+2026-12-05,python_minor,3.12,14
+2026-12-05,python_minor,3.13,1
+2026-12-05,python_minor,null,1
+2026-12-05,system,Linux,19
+2026-12-05,system,null,1
