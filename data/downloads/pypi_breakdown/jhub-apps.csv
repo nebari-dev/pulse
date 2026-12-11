@@ -741,3 +741,7 @@ date,dimension,category,count
 2026-12-08,system,null,1
 2026-12-09,python_minor,null,3
 2026-12-09,system,null,3
+2026-12-10,python_minor,3.12,8
+2026-12-10,python_minor,null,7
+2026-12-10,system,Linux,8
+2026-12-10,system,null,7
