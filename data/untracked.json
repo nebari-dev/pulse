@@ -5,6 +5,7 @@
   "nebari/charts/nebari-oci-mirror",
   "nebari/charts/pack-testbed",
   "nebari/javo",
+  "nebari/llm-serving-pack-limit-checker",
   "nebari/llm-serving-pack-openmeter-setup",
   "nebari/llm-serving-pack-usage-console",
   "nebari/mem0-pack-server",
