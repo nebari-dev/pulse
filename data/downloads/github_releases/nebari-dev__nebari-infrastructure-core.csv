@@ -8536,7 +8536,7 @@ date,tag,asset,cumulative
 2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_darwin_arm64.tar.gz,5
 2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_darwin_x86_64.tar.gz,4
 2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_linux_arm64.tar.gz,4
-2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_linux_x86_64.tar.gz,220
+2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_linux_x86_64.tar.gz,223
 2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_windows_arm64.zip,6
 2026-12-16,v0.13.0,nebari-infrastructure-core_0.13.0_windows_x86_64.zip,6
 2026-12-16,v0.13.0-rc.1,nebari-infrastructure-core-0.13.0-rc.1-source.tar.gz,2
@@ -8627,7 +8627,7 @@ date,tag,asset,cumulative
 2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_darwin_arm64.tar.gz,15
 2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_darwin_x86_64.tar.gz,1
 2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_linux_arm64.tar.gz,1
-2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_linux_x86_64.tar.gz,89
+2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_linux_x86_64.tar.gz,96
 2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_windows_arm64.zip,1
 2026-12-16,v0.19.0,nebari-infrastructure-core_0.19.0_windows_x86_64.zip,1
 2026-12-16,v0.19.0-rc.1,nebari-infrastructure-core-0.19.0-rc.1-source.tar.gz,1

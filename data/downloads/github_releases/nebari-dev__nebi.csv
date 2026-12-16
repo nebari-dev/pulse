@@ -10506,8 +10506,8 @@ date,tag,asset,cumulative
 2026-12-16,v0.16,nebi-desktop-windows-amd64.exe,4
 2026-12-16,v0.16,nebi-desktop-windows-amd64.exe.release.json,1
 2026-12-16,v0.16,nebi-desktop-windows-amd64.exe.sbom.spdx.json,2
-2026-12-16,v0.16,nebi_0.16_linux_arm64.tar.gz,102
-2026-12-16,v0.16,nebi_0.16_linux_x86_64.tar.gz,620
+2026-12-16,v0.16,nebi_0.16_linux_arm64.tar.gz,103
+2026-12-16,v0.16,nebi_0.16_linux_x86_64.tar.gz,621
 2026-12-16,v0.16,nebi_0.16_macOS_arm64.tar.gz,178
 2026-12-16,v0.16,nebi_0.16_macOS_x86_64.tar.gz,6
 2026-12-16,v0.16,nebi_0.16_windows_x86_64.zip,190
