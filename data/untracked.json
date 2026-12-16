@@ -4,6 +4,7 @@
   "nebari/charts/nebari-mem0",
   "nebari/charts/nebari-oci-mirror",
   "nebari/charts/pack-testbed",
+  "nebari/dask-gateway-pack",
   "nebari/javo",
   "nebari/llm-serving-pack-limit-checker",
   "nebari/llm-serving-pack-openmeter-setup",
