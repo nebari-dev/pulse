@@ -483,3 +483,5 @@ date,dimension,category,count
 2026-12-12,system,null,4
 2026-12-15,python_minor,null,34
 2026-12-15,system,null,34
+2026-12-16,python_minor,3.11,1
+2026-12-16,system,Windows,1
