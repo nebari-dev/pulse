@@ -2,6 +2,7 @@
  "quay": [
   "nebari/charts/dask-gateway-pack",
   "nebari/charts/javo",
+  "nebari/charts/nebari-cvat-pack",
   "nebari/charts/nebari-mem0",
   "nebari/charts/nebari-oci-mirror",
   "nebari/charts/pack-testbed",
