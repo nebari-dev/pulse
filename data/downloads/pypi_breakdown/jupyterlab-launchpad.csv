@@ -1300,3 +1300,8 @@ date,dimension,category,count
 2026-12-20,python_minor,null,2
 2026-12-20,system,Linux,5
 2026-12-20,system,null,2
+2026-12-21,python_minor,3.11,3
+2026-12-21,python_minor,3.12,8
+2026-12-21,python_minor,null,7
+2026-12-21,system,Linux,11
+2026-12-21,system,null,7
